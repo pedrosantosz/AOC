@@ -1,0 +1,2 @@
+.data
+	valores: .space
